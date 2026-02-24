@@ -1,0 +1,5 @@
+requests
+tabulate
+pytest
+dotenv
+os
